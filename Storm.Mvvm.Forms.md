@@ -29,6 +29,17 @@ public class App : MvvmApplication
     }
 }
 ```
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<mvvm:MvvmApplication xmlns="http://xamarin.com/schemas/2014/forms"
+                 xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                 xmlns:mvvm="clr-namespace:Storm.Mvvm;assembly=Storm.Mvvm.Forms"
+                 x:Class="Seasons.App">
+    <Application.Resources>
+
+    </Application.Resources>
+</mvvm:MvvmApplication>
+```
 
 ### ViewModelBase
 
