@@ -26,6 +26,7 @@ public partial class App : MvvmApplication
 {
     public App() : base(() => new HomePage())
     {
+        InitializeComponent();
     }
 }
 ```
