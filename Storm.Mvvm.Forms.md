@@ -19,12 +19,14 @@ public int Age
 
 ### MvvmApplication
 
-Your application must inherit MvvmApplication<T> where T should be the type of your MainPage.
+Your application must inherit MvvmApplication with a base constructor creating the MainPage.
 For instance, with a Page named `HomePage`, your Application will be declared like this : 
 ```c#
-public class App : MvvmApplication<HomePage>
+public class App : MvvmApplication
 {
-    // implementation of the App class
+    public App() : base(() => new HomePage())
+    {
+    }
 }
 ```
 
